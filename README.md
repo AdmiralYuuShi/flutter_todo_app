@@ -1,16 +1,22 @@
-# flutter_todo
+# Flutter TODO App
 
-A new Flutter project.
+## Deskripsi
+Aplikasi sederhana menggunakan Flutter untuk mencatat tugas harian
 
-## Getting Started
+## Fitur
+- Tambah Tugas
+- Tandai Tugas Selesai
+- Hapus Tugas
 
-This project is a starting point for a Flutter application.
+## Struktur Folder
+- main.dart
+- src/data/model - Data model
+- src/presentation/blocs - Berisi bloc
+- src/presentation/pages - Menyimpan semua halaman
+- src/presentation/widgets - Menyimpan semua widgets
 
-A few resources to get you started if this is your first Flutter project:
+## Cara menjalankan
+- flutter run
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Kontributor
+- [Hapid Moch Jamil](https://github.com/AdmiralYuuShi)
